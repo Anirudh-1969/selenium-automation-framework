@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="anirudhtestingSuite" parallel="classes" thread-count="5">
+	<test name="anirudhtest">
+		<classes>
+			<class name="org.orangehrmprojectanirudh.test.Loginpagetest"></class>
+			<class name="org.orangehrmprojectanirudh.test.HomePageTest"></class>
+		</classes>
+	</test>
+</suite> 
